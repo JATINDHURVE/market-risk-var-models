@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "var-models"
+version = "1.0.0"
+description = "Multi-method one-day Value at Risk (historical, delta-normal, Monte Carlo t-copula, GARCH, ARMA-GARCH-EVT) with backtesting"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Jatin Dhurve"}]
+dependencies = ["numpy", "pandas", "scipy", "statsmodels", "arch", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

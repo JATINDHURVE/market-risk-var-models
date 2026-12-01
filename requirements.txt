@@ -1,0 +1,10 @@
+# Python 3.11+ (tested on 3.12)
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+statsmodels>=0.14
+arch>=7.0
+matplotlib>=3.8
+pytest>=7.4
+# Only for scripts/download_market_data.py (real data, needs internet):
+# yfinance
